@@ -1,4 +1,6 @@
 # Asistente de Escritorio Inteligente (ESP32)
+#demo
+[![Ver video del asistente de escritorio funcionando](https://img.youtube.com/vi/EVWx6uQl-nI/maxresdefault.jpg)](https://youtu.be/EVWx6uQl-nI)
 
 Compañero de escritorio basado en **ESP32** desarrollado en **C++ (Arduino Framework)** que combina una interfaz expresiva en pantalla **OLED SSD1306**, monitoreo ambiental (**DHT22**) e integración en tiempo real con **Google Calendar**.
 
